@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>M.U.T.T. — Move Ur Tails Together</title>
-<meta name="description" content="M.U.T.T. (Move Ur Tails Together) is a furry dance party series in Connecticut built on PLURR values. No upcoming event scheduled yet — follow us for announcements.">
+<meta name="description" content="M.U.T.T. (Move Ur Tails Together) is a furry dance party series in Connecticut built on PLURR values. Next up: M.U.T.T. × Pet Night, CT-PAH's 5th Annual Pajama Party, Friday January 8, 2027 at 168 York Street Cafe, New Haven. 21+, $10 until 1am.">
 <meta property="og:title" content="M.U.T.T. — Move Ur Tails Together">
-<meta property="og:description" content="Furry dance party series. New Haven, CT. PLURR values. No upcoming event yet — stay tuned.">
-<meta property="og:image" content="https://mutt.dance/og-image.jpg">
+<meta property="og:description" content="M.U.T.T. × Pet Night: CT-PAH's 5th Annual Pajama Party. Fri Jan 8, 2027 · 168 York Street Cafe, New Haven CT · 21+ · $10 until 1am.">
+<meta property="og:image" content="https://mutt.dance/assets/img/mutt12-flyer.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
@@ -272,6 +272,8 @@
     color: var(--muted);
   }
 
+  .next-event-flyer { display: flex; align-items: flex-start; justify-content: flex-end; }
+
   .flyer-thumb {
     width: 180px;
     border-radius: 4px;
@@ -499,6 +501,7 @@
     .next-event-inner {
       grid-template-columns: 1fr;
     }
+    .next-event-flyer { justify-content: flex-start; }
     .event-card-inner { grid-template-columns: 1fr !important; }
     .flyer-thumb { width: 100% !important; max-width: 320px; }
     .plurr-grid {
@@ -535,45 +538,58 @@
 
 <!-- ══ NEXT EVENT ══════════════════════════════════════ -->
 <div class="next-event" id="next-event">
-  <div class="next-event-inner" style="grid-template-columns:1fr; max-width:800px;">
+  <div class="next-event-inner" style="max-width:860px;">
     <div class="next-event-info">
-      <span class="event-tag" style="background:var(--muted); color:#fff;">M.U.T.T. #11 &mdash; Coming November 2026</span>
-      <h2 class="event-title" style="font-size:2rem; margin-bottom:0.5rem;">Stay tuned.</h2>
-      <p style="color:rgba(232,232,240,0.7); font-size:1rem; max-width:560px; line-height:1.7; margin-bottom:2rem;">
-        The next M.U.T.T. is coming in November (date and venue TBA). Follow us on social to be the first to know.
-        In the meantime, catch M.U.T.T. DJs at <strong style="color:#fff;">CT-PAH Pet Night</strong> events in New Haven Connecticut.
+      <span class="event-tag" style="background:var(--green); color:#fff; border-color:var(--green);">M.U.T.T. #12 &mdash; Friday, January 8, 2027</span>
+      <h2 class="event-title">M.U.T.T. &times; Pet Night</h2>
+      <div style="font-family:'Barlow Condensed',sans-serif; font-size:1.15rem; letter-spacing:0.04em; color:var(--gold); margin-bottom:1.25rem;">CT-PAH&rsquo;s 5th Annual Pajama Party</div>
+      <p style="color:rgba(232,232,240,0.7); font-size:1rem; max-width:520px; line-height:1.7; margin-bottom:1.5rem;">
+        Celebrate the new year with M.U.T.T. at CT-PAH&rsquo;s annual pajama party. Petplay mosh on the second floor for CT-PAH members.
       </p>
-    </div>
-  </div>
-
-  <div style="max-width:800px; margin:0 auto; padding-top:0;">
-    <div class="section-label" style="padding-left:0; margin-bottom:1.5rem; color:var(--orange);">M.U.T.T. DJs on the road</div>
-    <div style="background:var(--card); border:1px solid var(--border); border-radius:8px; display:grid; grid-template-columns:auto 1fr; gap:0; overflow:hidden; max-width:800px;">
-      <div style="width:6px; background:linear-gradient(180deg,var(--orange),var(--red)); flex-shrink:0;"></div>
-      <div class="event-card-inner" style="display:grid; grid-template-columns:1fr auto; gap:1.5rem; align-items:start; padding:1.5rem 1.75rem;">
-        <div>
-          <div style="font-family:'Barlow Condensed',sans-serif; font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--orange); margin-bottom:0.4rem;">Pet Night &mdash; Friday, October 9, 2026</div>
-          <div style="font-family:'Bebas Neue',sans-serif; font-size:1.6rem; color:#fff; line-height:1.1; margin-bottom:0.6rem;">CT-PAH 5th Annual<br>Halloween Costume Contest</div>
-          <div style="font-family:'Barlow Condensed',sans-serif; font-size:0.88rem; color:var(--muted); margin-bottom:1rem; line-height:1.5;">
-            168 York St Cafe &mdash; New Haven, CT<br>
-            8:00 PM &ndash; 2:00 AM &mdash; $10 suggested donation<br>
-            <span style="color:var(--gold);">Fundraiser benefiting Q+</span>
-          </div>
-          <div class="lineup" style="margin-bottom:1.25rem;">
-            <div class="lineup-item"><span class="lineup-name">DJ Soul Selektah</span></div>
-            <div class="lineup-item"><span class="lineup-name">Cinnabun</span></div>
-            <div class="lineup-item"><span class="lineup-name">InvertedAgenda</span></div>
-            <div class="lineup-item"><span class="lineup-name">DJ Emily PupStar</span></div>
-          </div>
-          <a href="https://qplusct.org" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:0.85rem; padding:0.5rem 1.25rem;">About Q+ &rarr;</a>
-        </div>
-        <div style="flex-shrink:0;">
-          <img src="assets/img/5th-Annual-Costume-Contest-v3.png" alt="CT-PAH 5th Annual Halloween Costume Contest flyer" class="flyer-thumb" style="width:180px; border-radius:4px; display:block;">
-        </div>
+      <div class="event-details">
+        <strong>168 York Street Cafe</strong> &mdash; New Haven, CT<br>
+        21+ &nbsp;&middot;&nbsp; <strong>$10 until 1am</strong>
       </div>
+      <div class="lineup">
+        <div class="lineup-item"><span class="lineup-name">&hearts;GOJII&hearts;</span></div>
+        <div class="lineup-item"><span class="lineup-name">{ELSEIF}</span></div>
+        <div class="lineup-item"><span class="lineup-name">Emily PupStar</span></div>
+        <div class="lineup-item"><span class="lineup-name">DJ WATZITOOYA</span></div>
+        <div class="lineup-item"><span class="lineup-genre">Live visuals by</span><span class="lineup-name">Dekko Wolfe</span></div>
+      </div>
+      <!-- Eventbrite embedded checkout: the button opens the modal. If the widget script is blocked, the click falls back to the plain ticket link. -->
+      <button id="eventbrite-widget-modal-trigger-1082325036319" type="button" class="btn btn-primary" style="border:0; cursor:pointer;">Buy Tickets &rarr;</button>
+      <noscript><a href="https://www.eventbrite.com/e/mutt-x-pet-night-pajama-party-featuring-gojii-21-tickets-1082325036319?aff=mutt12web" rel="noopener noreferrer" target="_blank" class="btn btn-primary">Buy Tickets on Eventbrite</a></noscript>
+      <div style="font-family:'Barlow Condensed',sans-serif; font-size:0.8rem; letter-spacing:0.04em; color:var(--muted); margin-top:1.5rem; line-height:1.6;">
+        Produced by PupStar Productions &nbsp;&middot;&nbsp; Presented by Connecticut Pets &amp; Handlers<br>
+        Please read our <a href="conduct.html" style="color:var(--muted); text-decoration:underline;">code of conduct</a> before you come.
+      </div>
+    </div>
+    <div class="next-event-flyer">
+      <img src="assets/img/mutt12-flyer.jpg" alt="Flyer for M.U.T.T. &times; Pet Night, CT-PAH's 5th Annual Pajama Party. Friday January 8th at 168 York Street Cafe, New Haven CT. 21+, $10 until 1am. Featuring GOJII, {ELSEIF}, Emily PupStar and DJ WATZITOOYA, with live visuals by Dekko Wolfe." class="flyer-thumb" style="width:320px;" width="320" height="411">
     </div>
   </div>
 </div>
+
+<script src="https://www.eventbrite.com/static/widgets/eb_widgets.js"></script>
+<script>
+  (function () {
+    var triggerId = 'eventbrite-widget-modal-trigger-1082325036319';
+    var fallbackUrl = 'https://www.eventbrite.com/e/mutt-x-pet-night-pajama-party-featuring-gojii-21-tickets-1082325036319?aff=mutt12web';
+    var btn = document.getElementById(triggerId);
+    if (window.EBWidgets && btn) {
+      window.EBWidgets.createWidget({
+        widgetType: 'checkout',
+        eventId: '1082325036319',
+        modal: true,
+        modalTriggerElementId: triggerId
+      });
+    } else if (btn) {
+      // Widget script blocked or offline: open the regular Eventbrite page instead.
+      btn.addEventListener('click', function () { window.open(fallbackUrl, '_blank', 'noopener'); });
+    }
+  })();
+</script>
 
 <!-- ══ BRAND ZONE ══════════════════════════════════════ -->
 <div class="full-plurr-bar"><span></span><span></span><span></span><span></span><span></span></div>
@@ -628,6 +644,14 @@
   <div style="max-width:1000px; margin:0 auto;">
     <div class="section-label">Past events</div>
     <div class="events-grid">
+      <div class="event-card">
+        <div class="event-card-bar" style="background:linear-gradient(90deg,var(--green),var(--teal))"></div>
+        <div class="event-card-body">
+          <div class="event-card-num">#11</div>
+          <div class="event-card-name">MUZZLE</div>
+          <div class="event-card-meta">October 24, 2026<br>Last Ditch Bar, Greenfield MA</div>
+        </div>
+      </div>
       <div class="event-card">
         <div class="event-card-bar" style="background:linear-gradient(90deg,var(--red),var(--orange))"></div>
         <div class="event-card-body">
